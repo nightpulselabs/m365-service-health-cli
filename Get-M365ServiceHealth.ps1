@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     Zero-dependency PowerShell CLI to check Microsoft 365 Service Health via Microsoft Graph API.
 
